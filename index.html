@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Efrain Medina - Portfolio</title>
+  <meta name="description" content="Efrain Medina - frontend projects and coursework. National Dong Hwa University." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Primary">
+      <header class="brand">
+        <div id="sidebar-avatar" class="brand-avatar" role="img" aria-label="Profile image"></div>
+        <div class="brand-text">
+          <h1 id="sidebar-name">Efrain Medina</h1>
+          <p id="sidebar-tag">Frontend, Data Structures, Web APIs</p>
+        </div>
+      </header>
+
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a id="github-link" href="#" target="_blank" rel="noopener">View GitHub</a>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <section id="hero" class="hero" aria-labelledby="hero-heading">
+        <div class="hero-left">
+          <img id="github-avatar" class="hero-avatar" alt="Efrain's GitHub avatar" />
+        </div>
+
+        <div class="hero-right">
+          <h2 id="hero-heading" class="hero-title">Hi, I'm <span class="accent">Efrain</span>.</h2>
+          <p id="github-bio" class="muted">Loading bio…</p>
+
+          <div class="hero-meta">
+            <p class="meta-line">Student at <strong>National Dong Hwa University</strong>, ICDF scholar</p>
+            <p class="meta-line">Frontend developer focused on clean, maintainable code and real-world projects.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="resume.pdf" download class="button primary">Download Resume</a>
+            <a id="view-github" class="button ghost" target="_blank" rel="noopener">Open GitHub</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h3>About Me</h3>
+        <p id="about-text">
+          I am a frontend developer and computer science student at National Dong Hwa University. I specialize in building maintainable and efficient web applications using JavaScript, HTML, and CSS. My work emphasizes readability, modular architecture, and practical problem solving through data structures and real-world APIs. I enjoy turning complex technical challenges into clean, usable interfaces while continuously learning and refining my craft.
+        </p>
+
+        <div class="skills-row">
+          <div class="skill">
+            <h4>Core</h4>
+            <p>HTML, CSS, JavaScript (ES6+), DOM, Git, Eclipse, Java</p>
+          </div>
+          <div class="skill">
+            <h4>Tools</h4>
+            <p>VSCode, Chrome DevTools, GitHub Pages, Node.js (basic), Eclipse IDE, Ableton Live (basic music work)</p>
+          </div>
+          <div class="skill">
+            <h4>Coursework & Labs</h4>
+            <p>Data Structures, Probability, Web Programming labs, Circuits, Color Theory</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h3>Projects</h3>
+        <p class="muted">Public repositories from my GitHub. Click a repo to view it on GitHub.</p>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <div class="card">Loading projects…</div>
+        </div>
+
+        <div class="side-projects muted small">
+          <h4>Side / Personal</h4>
+          <p>
+            I also create music under <a href="https://duckdoesindie.bandcamp.com" target="_blank">Duck</a>. My work has been featured in <a href="https://daily.bandcamp.com/scene-report/central-america-shoegaze-bands-scene-report" target="_blank">Bandcamp's Central America shoegaze scene report</a>. Music is a creative outlet alongside my main focus on coding.
+          </p>
+        </div>
+      </section>
+
+      <section id="resume" class="section">
+        <h3>Resume</h3>
+        <p class="muted">Click to download my latest resume (PDF).</p>
+        <a href="resume.pdf" download class="button primary">Download Resume</a>
+      </section>
+
+      <section id="contact" class="section">
+        <h3>Contact</h3>
+        <p class="muted">I reply within 24 to 48 hours. Use the form or email below.</p>
+
+        <form id="contact-form" method="POST" action="https://formspree.io/f/mqagvjrw">
+          <label for="name">Name</label><br />
+          <input id="name" name="name" type="text" placeholder="Your name" required /><br />
+
+          <label for="email">Email</label><br />
+          <input id="email" name="email" type="email" placeholder="you@example.com" required /><br />
+
+          <label for="message">Message</label><br />
+          <textarea id="message" name="message" rows="5" placeholder="Short message..." required></textarea><br />
+
+          <button class="button primary" type="submit">Send message</button>
+          <button id="contact-fallback" type="button" class="button ghost">Send by email instead</button>
+
+          <p id="contact-status" class="small muted" style="margin-top:8px"></p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <small>Portfolio built for FastTrack'D, minimal, focused, and ready to demo.</small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
